@@ -36,4 +36,10 @@ Building projects to apply what I learn
 
 Improving code structure 
 
+🌐 Connect With Me
 
+LinkedIn: https://www.linkedin.com/in/rutuja-tayade-15a680357/
+
+Portfolio: 
+
+Email: rutujatayde410@gmail.com
